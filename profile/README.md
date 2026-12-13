@@ -2,13 +2,13 @@
 
 **Small tools you own. No accounts, no cloud, your data stays on your device.**
 
-### [▶ Try Turnstile live](https://zazsbrain.github.io/turnstile/), right in your browser. Nothing to install, no sign-up.
+### [▶ Try Mutoscope live](https://zazsbrain.github.io/mutoscope/), right in your browser. Nothing to install, no sign-up.
 
 ## Tools
 
 | Tool | What it does | Try it | Code |
 |---|---|---|---|
-| **Turnstile** | A rotating 3D deck for your projects. One HTML file, works on desktop, iPad and phone. | [Live demo](https://zazsbrain.github.io/turnstile/) | [zazsbrain/turnstile](https://github.com/zazsbrain/turnstile) |
+| **Mutoscope** | A rotating 3D deck for your projects. One HTML file, works on desktop, iPad and phone. | [Live demo](https://zazsbrain.github.io/mutoscope/) | [zazsbrain/mutoscope](https://github.com/zazsbrain/mutoscope) |
 
 Every tool is free, open source (MIT), and runs on your own device.
 
